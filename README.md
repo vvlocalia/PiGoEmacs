@@ -2,6 +2,16 @@
 An attempt to use Emacs + Pi via agent-shell 
 
 
+<img src="screenshots/pigo-emacs-markdown-and-startscreen.png" alt="Emacs with agent-shell: markdown view and start screen" width="800">
+
+*Emacs with agent-shell: markdown view and start screen*
+
+<img src="screenshots/pigo-emacs-vertico-git.png" alt="Emacs with vertico completion and git integration" width="800">
+
+*Emacs with vertico completion and git integration*
+
+All screenshots in full size : [screenshots/](screenshots/) (or click on images above)
+
 # Foreword
 
 This document is intended for non-developers who wish to experiment with a local AI agent, whether for the purpose of utilising a personal assistant, gaining an understanding of the principles, or achieving independence from GAFAM and other platforms. Instead of being imposed proprietary tools by employers who want to replace us, let's build our own tools.
@@ -10,15 +20,7 @@ Open-weights models have made huge progress since 2026, so you can now run the e
 
 The minimal requirements for local usage are: An 8 GB graphics card or a recent Apple Silicon processor. If you do not have this, you can also select an online inference provider (2).
 
-We would like to thank @SophieBosio for her help with learning Emacs, and @iMilnb, whose work on the SmolBsd/SmolClaw project (4) enabled us to test agentic AI on local models. Our current setup with Emacs Agent Shell was also inspired by a post by Philippe Charrière (5).
-
-<img src="screenshots/pigo-emacs-markdown-and-startscreen.png" alt="Emacs with agent-shell: markdown view and start screen" width="800">
-*Emacs with agent-shell: markdown view and start screen*
-
-<img src="screenshots/pigo-emacs-vertico-git.png" alt="Emacs with vertico completion and git integration" width="800">
-*Emacs with vertico completion and git integration*
-
-All screenshots in full size : [screenshots/](screenshots/) (or click on images above)
+We would like to thank [@SophieBosio](https://github.com/SophieBosio) for her help with learning Emacs, and [@iMilnb](https://github.com/iMilnb/), whose work on the SmolBsd/SmolClaw project (4) enabled us to test agentic AI on local models. Our current setup with Emacs Agent Shell was also inspired by a post by Philippe Charrière (5).
 
 1. https://bsky.app/profile/gaelvaroquaux.bsky.social/post/3n5qpw2wwls2g
 2. https://www.ovhcloud.com/en/public-cloud/ai-endpoints
