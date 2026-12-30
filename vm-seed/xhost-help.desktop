@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=X access help (clawd)
+Comment=Remind to grant the PiGo agent (clawd) X display access
+Exec=/usr/local/bin/xhost-help.sh
+Terminal=false
