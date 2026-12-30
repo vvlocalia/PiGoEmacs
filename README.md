@@ -12,19 +12,19 @@ The minimal requirements for local usage are: An 8 GB graphics card or a recent 
 
 We would like to thank @SophieBosio for her help with learning Emacs, and @iMilnb, whose work on the SmolBsd/SmolClaw project (4) enabled us to test agentic AI on local models. Our current setup with Emacs Agent Shell was also inspired by a post by Philippe Charrière (5).
 
-(1) https://bsky.app/profile/gaelvaroquaux.bsky.social/post/3n5qpw2wwls2g
-(2) https://www.ovhcloud.com/en/public-cloud/ai-endpoints
-(3) https://github.com/SophieBosio/.emacs.d
-(4) https://github.com/NetBSDfr/smolBSD/tree/main/service/clawd
-(5) https://k33g.org/p/20261004-acp-sbx-docker-agent
-
 <img src="screenshots/pigo-emacs-markdown-and-startscreen.png" alt="Emacs with agent-shell: markdown view and start screen" width="800">
 *Emacs with agent-shell: markdown view and start screen*
 
 <img src="screenshots/pigo-emacs-vertico-git.png" alt="Emacs with vertico completion and git integration" width="800">
 *Emacs with vertico completion and git integration*
 
-All screenshots : [screenshots/](screenshots/)
+All screenshots in full size : [screenshots/](screenshots/) (or click on images above)
+
+1. https://bsky.app/profile/gaelvaroquaux.bsky.social/post/3n5qpw2wwls2g
+2. https://www.ovhcloud.com/en/public-cloud/ai-endpoints
+3. https://github.com/SophieBosio/.emacs.d
+4. https://github.com/NetBSDfr/smolBSD/tree/main/service/clawd
+5. https://k33g.org/p/20261004-acp-sbx-docker-agent
 
 For a quick-start checklist (what to do after each reboot), see [QUICKSTART.md](QUICKSTART.md).
 
