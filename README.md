@@ -132,6 +132,7 @@ $LLAMA_SERVER \
   --ctx-size $((4096*24)) \
   --cache-type-k q4_0 \
   --cache-type-v q4_0 \
+  --cache-reuse 1 \
   --ubatch-size 2048 \
   --reasoning-budget 2048 \
   -ngl 999 ;               
@@ -153,6 +154,7 @@ $LLAMA_SERVER \
 - --ctx-size : size of the prompt context
 - --no-mmproj : do not load vision layers (multimodal models)
 - --cache-type-k and --cache-type-v : cache compression (set to q8_0 for better quality)
+- --cache-reuse 1 : min chunk size to attempt reusing from the cache via KV shifting
 - --ubatch-size : larger ubatch increases speed for "prefill" (prompt pre-processing)
 
 #### Other
