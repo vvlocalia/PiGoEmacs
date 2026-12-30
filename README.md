@@ -168,10 +168,10 @@ $LLAMA_SERVER \
 
 Useful references
 
-https://www.artificialignorance.net/run-qwen4-35b-a3b-8gb-12gb-16gb-gpu/
-https://lowvramlab.com/notes/qwen4-35b-a3b-8gb-vram-guide
-https://openclawdc.com/blog/llama-cpp-moe-cache-explained/
-https://unsloth.ai/docs/models/deepseek-v4.1-flash
+- https://www.artificialignorance.net/run-qwen4-35b-a3b-8gb-12gb-16gb-gpu/
+- https://lowvramlab.com/notes/qwen4-35b-a3b-8gb-vram-guide
+- https://openclawdc.com/blog/llama-cpp-moe-cache-explained/
+- https://unsloth.ai/docs/models/deepseek-v4.1-flash
 
 
 ### 2.2.3. if you want to compile from source
@@ -193,10 +193,10 @@ cmake --build  llama.cpp/build --config Release -j # -j allows to use all cores 
 
 Useful links :
 
-https://linuxcapable.com/how-to-install-cuda-on-ubuntu-linux/
-https://www.baeldung.com/linux/ubuntu-gpu-cuda
-https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
-https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/#nvcc-environment-variables
+- https://linuxcapable.com/how-to-install-cuda-on-ubuntu-linux/
+- https://www.baeldung.com/linux/ubuntu-gpu-cuda
+- https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
+- https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/#nvcc-environment-variables
 
 
 
@@ -462,8 +462,8 @@ Customisations go in `pre-early-init.el` / `post-init.el` (do not touch `init.el
    freezes under fast token streaming (see §4).
 
 
-(1) https://github.com/jamescherti/minimal-emacs.d
-(2) https://github.com/SophieBosio/.emacs.d
+1. https://github.com/jamescherti/minimal-emacs.d
+2. https://github.com/SophieBosio/.emacs.d
 
 
 ### 3.2.4 Cross access between the two accounts (optional but very useful)
