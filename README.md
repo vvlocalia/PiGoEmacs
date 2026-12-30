@@ -18,10 +18,10 @@ We would like to thank @SophieBosio for her help with learning Emacs, and @iMiln
 (4) https://github.com/NetBSDfr/smolBSD/tree/main/service/clawd
 (5) https://k33g.org/p/20261004-acp-sbx-docker-agent
 
-![Emacs with agent-shell: markdown view and start screen](screenshots/pigo-emacs-markdown-and-startscreen.png)
+<img src="screenshots/pigo-emacs-markdown-and-startscreen.png" alt="Emacs with agent-shell: markdown view and start screen" width="800">
 *Emacs with agent-shell: markdown view and start screen*
 
-![Emacs with vertico completion and git integration](screenshots/pigo-emacs-vertico-git.png)
+<img src="screenshots/pigo-emacs-vertico-git.png" alt="Emacs with vertico completion and git integration" width="800">
 *Emacs with vertico completion and git integration*
 
 All screenshots : [screenshots/](screenshots/)
