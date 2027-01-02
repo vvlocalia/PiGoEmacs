@@ -51,4 +51,10 @@ $ curl -fsSL https://get.docker.com | sudo REPO_ONLY=1 sh
 + sh -c chmod a+r /etc/apt/keyrings/docker.asc
 + sh -c echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian trixie stable" > /etc/apt/sources.list.d/docker.list
 + sh -c apt-get -qq update >/dev/null
+
+$ sudo apt install docker-sbx
+Lecture des listes de paquets... Fait
+Construction de l'arbre des dépendances... Fait
+Lecture des informations d'état... Fait      
+E: Impossible de trouver le paquet docker-sbx
 ```
